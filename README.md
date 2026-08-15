@@ -1,17 +1,39 @@
-# fultter_mobile_application
+import 'package:flutter/material.dart';
 
-A new Flutter project.
+void main() {
+  runApp(const MyApp());
+}
 
-## Getting Started
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
-This project is a starting point for a Flutter application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Mobile Application',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: const MyHomePage(),
+    );
+  }
+}
 
-A few resources to get you started if this is your first Flutter project:
+class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Flutter Mobile App'),
+      ),
+      body: const Center(
+        child: Text(
+          'Welcome to Flutter!',
+          style: TextStyle(fontSize: 24),
+        ),
+      ),
+    );
+  }
+}
